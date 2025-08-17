@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulaire Étudiant UIK</title>
+  <style>
+    /* Style général de la page et du formulaire */
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8fa;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .form-container {
+      background-color: #d3e0ea; /* Bleu clair comme sur l’image */
+      padding: 20px 30px;
+      border-radius: 8px;
+      width: 600px;
+      box-sizing: border-box;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 20px;
+    }
+
+    /* Partie formulaire */
+    form {
+      flex-grow: 1;
+    }
+
+    /* Style des labels pour alignement à gauche */
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: normal;
+      color: #333;
+      width: 140px; /* largeur pour aligner */
+      float: left;
+      margin-right: 10px;
+    }
+
+    /* Style des champs de saisie */
+    input[type="text"],
+    input[type="date"],
+    textarea {
+      width: calc(100% - 160px); /* Emplacement restant pour les champs */
+      padding: 6px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 14px;
+      color: #222;
+      float: left;
+    }
+
+    /* Le textarea plus grand */
+    textarea {
+      resize: vertical;
+      height: 60px;
+    }
+
+    /* Pour chaque ligne du formulaire : conteneur */
+    .form-row {
+      clear: both;
+      overflow: hidden;
+    }
+
+    /* Image de profil sur le côté droit */
+    .photo-container img {
+      width: 140px;
+      height: 160px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 2px solid #eaeaea;
+    }
+
+    /* Bouton ou texte à la fin (ici juste illustration) */
+    .footer {
+      margin-top: 30px;
+      display: flex;
+      justify-content: flex-start;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* Petit texte sous formulaire */
+    .submit-button {
+      margin-top: 20px;
+      clear: both;
+      padding-left: 150px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <!-- Formulaire avec les champs, chaque ligne entourée par .form-row -->
+    <form>
+
+      <div class="form-row">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" value="KUSEYA"/>
+      </div>
+
+      <div class="form-row">
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom" name="prenom" value="Rochana"/>
+      </div>
+
+      <div class="form-row">
+        <label for="nationalite">Nationalité</label>
+        <input type="text" id="nationalite" name="nationalite"value="Congolaise" />
+      </div>
+
+      <div class="form-row">
+        <label for="dateNaissance">Date de naissance</label>
+        <input type="text" id="dateNaissance" name="dateNaissance" value="25/12/1996"/>
+      </div>
+
+      <div class="form-row">
+        <label for="cin">CIN / Passeport</label>
+        <input type="text" id="cin" name="cin" value="OP0006476"/>
+      </div>
+
+      <div class="form-row">
+        <label for="anneeUniv">Année Universitaire</label>
+        <input type="text" id="anneeUniv" name="anneeUniv" value="2020/2021"/>
+      </div>
+
+      <div class="form-row" style="height: 80px;">
+        <label for="filiere">Filière</label>
+        <textarea id="filiere" name="filiere">INFORMATIQUE AUDIO VISUAL</textarea>
+      </div>
+
+      <div class="form-row">
+        <label for="niveau">Niveau</label>
+        <input type="text" id="niveau" name="niveau" value="2ème année" />
+      </div>
+
+      <div class="form-row">
+        <label for="moyenne">Moyenne générale</label>
+        <input type="text" id="moyenne" name="moyenne" value="15,56" />
+      </div>
+
+      <div class="form-row">
+        <label for="decision">Décision du jury</label>
+        <input type="text" id="decision" name="decision" value="Admis(e) Mention Passable" />
+      </div>
+
+    </form>
+
+    <!-- Conteneur image photo côté droit, comme sur l’image -->
+    <div class="photo-container" style="margin-left: 10px;">
+      <img src="D:\ROCH.jpg" alt="Photo Étudiant" />
+    </div>
+  </div>
+
+</body>
+</html>
